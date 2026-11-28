@@ -124,5 +124,5 @@ This repository is published to show the code, so it is not meant to be run out 
 
 ## Authors
 
-Federico Pitaccolo
-Alberto Pochettino
+- Federico Pitaccolo
+- Alberto Pochettino
