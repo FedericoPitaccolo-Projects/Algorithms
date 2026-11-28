@@ -1,0 +1,29 @@
+# Eseguibili e file compilati
+*.exe
+*.o
+*.obj
+*.out
+
+# Java
+*.class
+*.jar
+
+# Cartelle di build
+exe/
+build/
+bin/
+out/
+Ex_2/build/
+
+# Output generati dai programmi
+result.csv
+data.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git vecchio (per sicurezza)
+.git/
